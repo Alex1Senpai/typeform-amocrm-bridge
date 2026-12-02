@@ -1,0 +1,22 @@
+{
+  "hidden": {
+    "utm_source": 100001,
+    "utm_medium": 100002,
+    "utm_campaign": 100003,
+    "utm_content": 100004,
+    "utm_term": 100005,
+    "gclid": 100006,
+    "fbclid": 100007
+  },
+  "answers": [
+    { "ref": "full_name", "fieldId": 100101, "type": "text" },
+    { "ref": "company", "fieldId": 100102, "type": "text" },
+    { "ref": "preferred_date", "fieldId": 100103, "type": "date" },
+    {
+      "ref": "plan",
+      "fieldId": 100104,
+      "type": "enum",
+      "enum": { "starter": 200001, "business": 200002, "enterprise": 200003, "not sure": 200004 }
+    }
+  ]
+}
