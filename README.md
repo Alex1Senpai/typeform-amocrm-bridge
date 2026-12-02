@@ -1,5 +1,7 @@
 # typeform-amocrm-bridge
 
+[![CI](https://github.com/Alex1Senpai/typeform-amocrm-bridge/actions/workflows/ci.yml/badge.svg)](https://github.com/Alex1Senpai/typeform-amocrm-bridge/actions/workflows/ci.yml)
+
 Turns Typeform submissions into amoCRM leads, reliably.
 
 A naive "webhook → create lead" handler makes a new lead on every delivery retry and every re-submission. Sales managers then merge duplicates by hand, and UTM data gets lost along the way. This service sits between the two: it verifies each webhook, recognises repeated deliveries and re-submissions, and keeps one lead per person with all answers, contact data and ad tracking fields filled in.
